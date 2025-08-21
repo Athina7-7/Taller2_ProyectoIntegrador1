@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container text-center mt-4">
+    <h3>Movies per Year</h3>
+    <img src="data:image/png;base64,{{ graphic }}" class="img-fluid rounded shadow" alt="Movies per year chart">
+</div>
+
+<div class="container text-center mt-5">
+    <h3>Movies per Genre (First Genre Only)</h3>
+    <img src="data:image/png;base64,{{ genre_graphic }}" class="img-fluid rounded shadow" alt="Movies per genre chart">
+</div>
+
+{% endblock content %}
